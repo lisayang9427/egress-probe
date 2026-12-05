@@ -1,5 +1,3 @@
 # egress-probe
-Minimal diagnostic web app: on startup it queries public IP-introspection
-endpoints (ip-api.com, ipinfo.io) from inside the runtime and serves the
-results as JSON on `/`. Used to verify the hosting platform's outbound
-egress characteristics.
+Small web service: serves a static hello page and a WebSocket echo/relay
+endpoint used for connectivity diagnostics.
