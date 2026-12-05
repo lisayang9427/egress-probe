@@ -6,4 +6,4 @@ RUN apk add --no-cache curl unzip ca-certificates python3 \
  && rm /tmp/xray.zip
 WORKDIR /app
 COPY mux.py entrypoint.sh ./
-CMD ["sh", "/entrypoint.sh"]
+CMD ["sh", "/app/entrypoint.sh"]
